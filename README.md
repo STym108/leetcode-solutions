@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/STym108/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/STym108/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/STym108/leetcode-solutions/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/STym108/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/STym108/leetcode-solutions/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/STym108/leetcode-solutions/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/STym108/leetcode-solutions/tree/master/0139-word-break) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/STym108/leetcode-solutions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/STym108/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/STym108/leetcode-solutions/tree/master/0040-combination-sum-ii) |
+| [0049-group-anagrams](https://github.com/STym108/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/STym108/leetcode-solutions/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/STym108/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/STym108/leetcode-solutions/tree/master/0057-insert-interval) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/STym108/leetcode-solutions/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/STym108/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/STym108/leetcode-solutions/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/STym108/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/STym108/leetcode-solutions/tree/master/0169-majority-element) |
@@ -254,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/STym108/leetcode-solutions/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/STym108/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/STym108/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/STym108/leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/STym108/leetcode-solutions/tree/master/0229-majority-element-ii) |
